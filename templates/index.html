@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Time App</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+
+        <h1> 🌍 World Time App </h1>
+
+        <div class="selectors">
+            <label>اختر القارة:</label>
+            <select id="continent"></select>
+
+            <label>اختر الدولة:</label>
+            <select id="country"></select>
+
+            <label>اختر المدينة:</label>
+            <select id="city"></select>
+        </div>
+
+        <button onclick="getTime()">عرض الوقت</button>
+
+        <div id="timeDisplay" class="result"></div>
+
+        <label class="switch">
+            <input type="checkbox" id="darkMode">
+            وضع داكن
+        </label>
+
+    </div>
+
+    <script src="/static/js/time.js"></script>
+</body>
+</html>
