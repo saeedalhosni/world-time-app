@@ -1,9 +1,9 @@
 # 🌍 World Time Viewer — تطبيق عرض الوقت حول العالم
 
 ### 📽️ Video Demo:
-[(ضع رابط الفيديو هنا بعد الرفع على YouTube)
-](https://youtu.be/xuGG1XyC3Y0?si=GP95xshObflv1oar)
----
+[( رابط الفيديو على YouTube)
+[](https://youtu.be/xuGG1XyC3Y0?si=GP95xshObflv1oar)
+](https://youtu.be/T5KtO80NFj4?si=M0TvYRBMIc8T2LW6)---
 
 ## 📝 Description
 
